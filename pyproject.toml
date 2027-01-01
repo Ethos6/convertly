@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.24"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -28,22 +28,22 @@ classifiers = [
   "Topic :: Utilities",
 ]
 dependencies = [
-  "pillow>=10.3",
-  "pypdf>=4.2",
-  "pypdfium2>=4.30",
-  "openpyxl>=3.1",
-  "python-docx>=1.1",
-  "PyYAML>=6.0",
+  "pillow>=12.3.0",
+  "pypdf>=7.4.2",
+  "pypdfium2>=5.16.1",
+  "openpyxl>=3.1.5",
+  "python-docx>=1.2.0",
+  "PyYAML>=6.0.5",
   "tomli>=2.0; python_version < '3.11'",
-  "tomli-w>=1.0",
+  "tomli-w>=1.2.0",
   "defusedxml>=0.7.1",
-  "markdown>=3.5",
-  "reportlab>=4.0",
+  "markdown>=3.10.3",
+  "reportlab>=5.2.0",
 ]
 
 [project.optional-dependencies]
-heic = ["pillow-heif>=0.16"]
-dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5", "build>=1.2"]
+heic = ["pillow-heif>=1.8.1"]
+dev = ["pytest>=9.2.0", "pytest-cov>=7.1.0", "ruff>=0.17.8", "build>=1.6.1"]
 
 [project.scripts]
 convertly = "convertly.cli:main"
